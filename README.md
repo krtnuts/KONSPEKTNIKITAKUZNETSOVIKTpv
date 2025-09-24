@@ -1,0 +1,2 @@
+# KONSPEKTNIKITAKUZNETSOVIKTpv
+minu konspekt
